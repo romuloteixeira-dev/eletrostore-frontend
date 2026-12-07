@@ -12,7 +12,7 @@ function LoginBody() {
                 <div id="logo-container">
                     <img
                         id="login-logo"
-                        src="/logo.png"
+                        src="/brand/logo.svg"
                         alt="Eletrostore"
                     />
 
