@@ -1,0 +1,379 @@
+
+/* LAYOUT PRINCIPAL */
+
+.register-page {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+    background-color: var(--color-surface);
+}
+
+/* PAINEL INSTITUCIONAL */
+
+.register-brand {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    padding: 64px;
+
+    background: linear-gradient(
+        135deg,
+        var(--color-secondary),
+        #172e60
+    );
+
+    color: var(--color-surface);
+}
+
+.register-logo {
+    width: 220px;
+    height: auto;
+}
+
+.register-brand-content {
+    position: relative;
+    z-index: 1;
+}
+
+.register-brand-content span {
+    display: block;
+    margin-bottom: var(--space-lg);
+    color: var(--color-accent);
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.register-brand-content h1 {
+    font-size: clamp(40px, 5vw, 72px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: var(--space-lg);
+}
+
+.register-brand-content p {
+    max-width: 380px;
+    color: #CBD5E1;
+    font-size: var(--font-size-lg);
+    line-height: 1.7;
+}
+
+/* DECORAÇÃO */
+
+.register-decoration {
+    position: absolute;
+    right: -100px;
+    bottom: -100px;
+
+    width: 480px;
+    height: 480px;
+
+    border: 1px solid rgba(56, 189, 248, 0.15);
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.register-decoration::before,
+.register-decoration::after {
+    content: "";
+    position: absolute;
+    border: 1px solid rgba(56, 189, 248, 0.12);
+    border-radius: 50%;
+}
+
+.register-decoration::before {
+    inset: -60px;
+}
+
+.register-decoration::after {
+    inset: -120px;
+}
+
+.register-decoration img {
+    width: 65%;
+    opacity: 0.25;
+}
+
+.register-footer {
+    color: #94A3B8;
+    font-size: var(--font-size-xs);
+}
+
+/* PAINEL DO FORMULÁRIO */
+
+.register-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-2xl);
+}
+
+.register-container {
+    width: 100%;
+    max-width: 420px;
+}
+
+.register-heading {
+    margin-bottom: var(--space-xl);
+}
+
+.register-heading h2 {
+    color: var(--color-text);
+    font-size: var(--font-size-2xl);
+    letter-spacing: -1px;
+    margin-bottom: var(--space-sm);
+}
+
+.register-heading p {
+    color: var(--color-text-muted);
+    font-size: var(--font-size-sm);
+}
+
+/* FORMULÁRIO */
+
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.register-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.register-field label {
+    color: var(--color-text);
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+}
+
+.register-field input {
+    width: 100%;
+    height: 52px;
+    padding: 0 var(--space-md);
+
+    color: var(--color-text);
+    background-color: var(--color-background);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+
+    transition: var(--transition-fast);
+}
+
+.register-field input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.register-field input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+/* CAMPO DE SENHA */
+
+.register-password {
+    position: relative;
+}
+
+.register-password input {
+    padding-right: 52px;
+}
+
+.register-password button {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+    color: var(--color-text-muted);
+    font-size: 18px;
+}
+
+.register-help {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+/* BOTÃO PRINCIPAL */
+
+.register-submit {
+    width: 100%;
+    height: 52px;
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+
+    font-weight: 600;
+    transition: var(--transition-fast);
+}
+
+.register-submit:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* MENSAGENS */
+
+.register-message {
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    font-size: var(--font-size-sm);
+    text-align: center;
+}
+
+.register-message.error {
+    color: #B91C1C;
+    background-color: #FEF2F2;
+    border: 1px solid #FECACA;
+}
+
+.register-message.success {
+    color: #15803D;
+    background-color: #F0FDF4;
+    border: 1px solid #BBF7D0;
+}
+
+/* VOLTAR PARA LOGIN */
+
+.register-back {
+    text-align: center;
+    margin-top: var(--space-xl);
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+}
+
+.register-back a {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.register-back a:hover {
+    text-decoration: underline;
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .register-brand {
+        padding: 40px;
+    }
+
+    .register-content {
+        padding: 32px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .register-page {
+        grid-template-columns: 1fr;
+    }
+
+    .register-brand {
+        padding: 28px 24px;
+        gap: 24px;
+    }
+
+    .register-logo {
+        width: 180px;
+    }
+
+    .register-brand-content h1 {
+        font-size: 32px;
+        letter-spacing: -1px;
+        margin: 0;
+    }
+
+    .register-brand-content h1 br,
+    .register-brand-content span,
+    .register-brand-content p,
+    .register-decoration,
+    .register-footer {
+        display: none;
+    }
+
+    .register-content {
+        padding: 40px 24px;
+    }
+
+    .register-heading h2 {
+        font-size: 26px;
+    }
+
+}
+
+@media (max-width: 360px) {
+
+    .register-content {
+        padding: 32px 16px;
+    }
+
+}
+
+
+/* REQUISITOS DA SENHA */
+
+.password-requirements {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    padding: var(--space-md);
+
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+}
+
+.password-requirements p {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--space-xs);
+}
+
+.requirement {
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+
+    transition: color 0.2s ease;
+}
+
+.requirement.valid {
+    color: #15803D;
+}
