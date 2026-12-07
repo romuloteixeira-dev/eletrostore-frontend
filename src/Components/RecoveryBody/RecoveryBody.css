@@ -1,0 +1,279 @@
+
+.recovery-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-xl);
+    background-color: var(--color-background);
+}
+
+.recovery-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 40px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-lg);
+}
+
+.recovery-logo {
+    width: 190px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* PROGRESSO */
+
+.recovery-progress {
+    display: flex;
+    gap: 8px;
+}
+
+.recovery-step {
+    flex: 1;
+    height: 4px;
+    border-radius: var(--radius-full);
+    background-color: var(--color-border);
+}
+
+.recovery-step.active {
+    background-color: var(--color-primary);
+}
+
+.recovery-step-label {
+    font-size: var(--font-size-xs);
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--color-text-muted);
+    margin-top: -16px;
+}
+
+/* ÍCONES */
+
+.recovery-icon {
+    width: 56px;
+    height: 56px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: var(--radius-lg);
+    background-color: #EFF6FF;
+    color: var(--color-primary);
+    font-size: 24px;
+}
+
+.recovery-icon.success {
+    background-color: #F0FDF4;
+    color: var(--color-success);
+}
+
+/* TÍTULOS */
+
+.recovery-heading h1,
+.recovery-success h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+    color: var(--color-text);
+    margin-bottom: var(--space-sm);
+}
+
+.recovery-heading p,
+.recovery-success p {
+    font-size: var(--font-size-sm);
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+
+.recovery-heading strong {
+    display: block;
+    font-size: var(--font-size-sm);
+    overflow-wrap: anywhere;
+    margin-top: var(--space-sm);
+}
+
+/* FORMULÁRIO */
+
+.recovery-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.recovery-field {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.recovery-field label {
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.recovery-field input {
+    width: 100%;
+    height: 52px;
+
+    padding: 0 var(--space-md);
+
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-text);
+
+    transition: var(--transition-fast);
+}
+
+.recovery-field input:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.recovery-field input::placeholder {
+    color: var(--color-text-muted);
+}
+
+.recovery-code {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 10px;
+}
+
+/* CAMPO DE SENHA */
+
+.recovery-password {
+    position: relative;
+}
+
+.recovery-password input {
+    padding-right: 52px;
+}
+
+.recovery-password button {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: transparent;
+    border: none;
+    color: var(--color-text-muted);
+    font-size: 18px;
+}
+
+/* BOTÕES */
+
+.recovery-submit {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 52px;
+    padding: 12px;
+
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+
+    border: none;
+    border-radius: var(--radius-md);
+
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    text-align: center;
+
+    transition: var(--transition-fast);
+}
+
+.recovery-submit:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.recovery-link,
+.recovery-back {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border: none;
+    background: transparent;
+    color: var(--color-primary);
+
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+}
+
+.recovery-link:hover,
+.recovery-back:hover {
+    text-decoration: underline;
+}
+
+/* MENSAGENS */
+
+.recovery-message {
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-size: var(--font-size-sm);
+    text-align: center;
+}
+
+.recovery-demo {
+    padding: 12px;
+    border-radius: var(--radius-md);
+    background-color: #EFF6FF;
+    color: #1D4ED8;
+    font-size: var(--font-size-xs);
+}
+
+/* SUCESSO */
+
+.recovery-success {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-md);
+    text-align: center;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 480px) {
+
+    .recovery-page {
+        padding: 16px;
+    }
+
+    .recovery-container {
+        padding: 24px;
+    }
+
+    .recovery-heading h1,
+    .recovery-success h1 {
+        font-size: 24px;
+    }
+
+}
+

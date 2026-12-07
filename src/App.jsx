@@ -1,6 +1,7 @@
 
 import LoginPage from "./Pages/LoginPage"
 import RegisterPage from "./Pages/RegisterPage"
+import RecoveryPage from "./Pages/RecoveryPage"
 
 import {
     BrowserRouter,
@@ -12,6 +13,7 @@ import {
 function App() {
 
     return (
+
         <BrowserRouter>
 
             <Routes>
@@ -31,9 +33,15 @@ function App() {
                     element={<RegisterPage />}
                 />
 
+                <Route
+                    path="/recuperar-senha"
+                    element={<RecoveryPage />}
+                />
+
             </Routes>
 
         </BrowserRouter>
+
     )
 }
 

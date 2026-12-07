@@ -151,15 +151,12 @@ function LoginBody() {
 
                         </div>
 
-                        <button
-                            type="button"
+                        <Link
                             className="forgot-password"
-                            onClick={() =>
-                                setMensagem("Recuperação de senha em desenvolvimento.")
-                            }
+                            to="/recuperar-senha"
                         >
                             Esqueceu a senha?
-                        </button>
+                        </Link>
 
                         <button
                             type="submit"

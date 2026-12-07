@@ -342,62 +342,6 @@
 }
 
 
-/* INDICADOR DE FORÇA DA SENHA */
-
-.password-strength {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-sm);
-}
-
-.strength-bars {
-    display: flex;
-    gap: 6px;
-}
-
-.strength-bar {
-    flex: 1;
-    height: 5px;
-    border-radius: var(--radius-full);
-    background-color: var(--color-border);
-
-    transition: background-color 0.3s ease;
-}
-
-.strength-bar.weak {
-    background-color: var(--color-error);
-}
-
-.strength-bar.medium {
-    background-color: var(--color-warning);
-}
-
-.strength-bar.strong {
-    background-color: var(--color-success);
-}
-
-.strength-label {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: var(--space-sm);
-
-    font-size: var(--font-size-xs);
-    color: var(--color-text-muted);
-}
-
-.strength-label .weak {
-    color: var(--color-error);
-}
-
-.strength-label .medium {
-    color: var(--color-warning);
-}
-
-.strength-label .strong {
-    color: var(--color-success);
-}
-
 /* REQUISITOS DA SENHA */
 
 .password-requirements {

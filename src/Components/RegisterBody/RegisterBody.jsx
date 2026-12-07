@@ -1,4 +1,5 @@
-
+import PasswordStrength from "../PasswordStrength/PasswordStrength"
+import { isPasswordValid } from "../PasswordStrength/passwordRules"
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import { FaRegEye, FaRegEyeSlash } from "react-icons/fa"
@@ -16,50 +17,7 @@ function RegisterBody() {
     const [sucesso, setSucesso] = useState(false)
 
 
-    const requisitosSenha = [
-        {
-            texto: "No mínimo 8 caracteres",
-            valido: senha.length >= 8
-        },
-        {
-            texto: "Uma letra maiúscula",
-            valido: /[A-Z]/.test(senha)
-        },
-        {
-            texto: "Uma letra minúscula",
-            valido: /[a-z]/.test(senha)
-        },
-        {
-            texto: "Um número",
-            valido: /[0-9]/.test(senha)
-        },
-        {
-            texto: "Um caractere especial",
-            valido: /[^a-zA-Z0-9\s]/.test(senha)
-        }
-    ]
-
-    const pontuacaoSenha = requisitosSenha.filter(
-        requisito => requisito.valido
-    ).length
-
-    const senhaValida = pontuacaoSenha === 5
-
-    const forcaSenha =
-        pontuacaoSenha <= 2
-            ? "Fraca"
-            : pontuacaoSenha <= 4
-                ? "Média"
-                : "Forte"
-
-    const classeForca =
-        pontuacaoSenha <= 2
-            ? "weak"
-            : pontuacaoSenha <= 4
-                ? "medium"
-                : "strong"
-
-
+    const senhaValida = isPasswordValid(senha)
 
     function handleRegister(event) {
         event.preventDefault()
@@ -205,61 +163,7 @@ function RegisterBody() {
                             </div>
 
 
-                            <div className="password-strength">
-
-                                <div className="strength-bars">
-
-                                    {[1, 2, 3, 4, 5].map((nivel) => (
-                                        <span
-                                            key={nivel}
-                                            className={
-                                                nivel <= pontuacaoSenha
-                                                    ? `strength-bar ${classeForca}`
-                                                    : "strength-bar"
-                                            }
-                                        />
-                                    ))}
-
-                                </div>
-
-                                <div className="strength-label">
-
-                                    <span>Força da senha</span>
-
-                                    <strong className={senha ? classeForca : ""}>
-                                        {senha ? forcaSenha : "Não definida"}
-                                    </strong>
-
-                                </div>
-
-                                <div className="password-requirements">
-
-                                    <p>Sua senha deve conter:</p>
-
-                                    {requisitosSenha.map((requisito) => (
-
-                                        <div
-                                            key={requisito.texto}
-                                            className={
-                                                requisito.valido
-                                                    ? "requirement valid"
-                                                    : "requirement"
-                                            }
-                                        >
-
-                                            <span aria-hidden="true">
-                                                {requisito.valido ? "✓" : "○"}
-                                            </span>
-
-                                            <span>{requisito.texto}</span>
-
-                                        </div>
-
-                                    ))}
-
-                                </div>
-
-                            </div>
+                            <PasswordStrength senha={senha} />
 
 
                         </div>
