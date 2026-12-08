@@ -28,6 +28,7 @@ function LoginBody() {
 
     // LOGIN DEMONSTRATIVO
 
+
     function handleLogin(event) {
 
         event.preventDefault()
@@ -37,14 +38,10 @@ function LoginBody() {
             return
         }
 
-        const acessoPermitido = entrar(usuario)
+        const resultado = entrar(usuario, senha)
 
-        if (!acessoPermitido) {
-
-            setMensagem(
-                "Conta demonstrativa não encontrada. Realize o cadastro primeiro."
-            )
-
+        if (!resultado.sucesso) {
+            setMensagem(resultado.mensagem)
             return
         }
 
@@ -53,6 +50,7 @@ function LoginBody() {
 
         navigate("/minha-conta")
     }
+
 
     return (
 

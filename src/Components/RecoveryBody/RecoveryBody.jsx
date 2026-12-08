@@ -1,6 +1,7 @@
 
 import { useState } from "react"
 import { Link } from "react-router-dom"
+import { useAuth } from "../../contexts/useAuth.js"
 
 import {
     FaRegEnvelope,
@@ -26,6 +27,7 @@ function RecoveryBody() {
     const [confirmarSenha, setConfirmarSenha] = useState("")
     const [mostrarSenha, setMostrarSenha] = useState(false)
     const [mensagem, setMensagem] = useState("")
+    const { recuperarSenha } = useAuth()
 
     // Código utilizado exclusivamente na simulação
 
@@ -57,6 +59,7 @@ function RecoveryBody() {
         setEtapa(3)
     }
 
+
     function handleSenha(event) {
 
         event.preventDefault()
@@ -71,11 +74,19 @@ function RecoveryBody() {
             return
         }
 
+        const senhaAtualizada = recuperarSenha(email, senha)
+
+        if (!senhaAtualizada) {
+            setMensagem("Conta não encontrada. Verifique seu e-mail.")
+            return
+        }
+
         setMensagem("")
         setSenha("")
         setConfirmarSenha("")
         setEtapa(4)
     }
+
 
     function voltar() {
         setMensagem("")
@@ -376,9 +387,10 @@ function RecoveryBody() {
                         <h1>Recuperação concluída!</h1>
 
                         <p>
-                            Sua simulação de recuperação
-                            foi concluída com sucesso.
-                            Nenhuma senha real foi alterada.
+                            Sua senha demonstrativa foi atualizada
+                            com sucesso. Utilize sua nova senha
+                            para acessar sua conta.
+                            A senha anterior não é mais válida.
                         </p>
 
                         <Link
