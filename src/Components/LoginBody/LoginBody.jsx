@@ -1,19 +1,35 @@
 
 import { useState } from "react"
 import { FcGoogle } from "react-icons/fc"
-import { FaLinkedin, FaRegEye, FaRegEyeSlash } from "react-icons/fa"
-import { Link } from "react-router-dom"
+import {
+    FaLinkedin,
+    FaRegEye,
+    FaRegEyeSlash
+} from "react-icons/fa"
+
+import { Link, useNavigate } from "react-router-dom"
+import { useAuth } from "../../contexts/useAuth.js"
 
 import "./LoginBody.css"
 
 function LoginBody() {
+
+    // CONTEXTO E NAVEGAÇÃO
+
+    const { entrar } = useAuth()
+    const navigate = useNavigate()
+
+    // ESTADOS
 
     const [usuario, setUsuario] = useState("")
     const [senha, setSenha] = useState("")
     const [mostrarSenha, setMostrarSenha] = useState(false)
     const [mensagem, setMensagem] = useState("")
 
+    // LOGIN DEMONSTRATIVO
+
     function handleLogin(event) {
+
         event.preventDefault()
 
         if (!usuario.trim() || !senha.trim()) {
@@ -21,10 +37,25 @@ function LoginBody() {
             return
         }
 
-        setMensagem("Autenticação ainda não integrada ao servidor.")
+        const acessoPermitido = entrar(usuario)
+
+        if (!acessoPermitido) {
+
+            setMensagem(
+                "Conta demonstrativa não encontrada. Realize o cadastro primeiro."
+            )
+
+            return
+        }
+
+        setMensagem("")
+        setSenha("")
+
+        navigate("/minha-conta")
     }
 
     return (
+
         <main className="login-page">
 
             {/* PAINEL INSTITUCIONAL */}
@@ -55,8 +86,14 @@ function LoginBody() {
 
                 </div>
 
-                <div className="brand-decoration" aria-hidden="true">
-                    <img src="/brand/symbol.svg" alt="" />
+                <div
+                    className="brand-decoration"
+                    aria-hidden="true"
+                >
+                    <img
+                        src="/brand/symbol.svg"
+                        alt=""
+                    />
                 </div>
 
                 <footer className="brand-footer">
@@ -72,6 +109,8 @@ function LoginBody() {
 
                 <div className="login-container">
 
+                    {/* TÍTULO */}
+
                     <div className="login-heading">
 
                         <h2>Bem-vindo de volta.</h2>
@@ -82,30 +121,37 @@ function LoginBody() {
 
                     </div>
 
+                    {/* FORMULÁRIO */}
+
                     <form
                         className="login-form"
                         onSubmit={handleLogin}
                     >
 
+                        {/* CAMPO DE E-MAIL */}
+
                         <div className="form-group">
 
                             <label htmlFor="usuario">
-                                Usuário ou e-mail
+                                E-mail
                             </label>
 
                             <input
                                 id="usuario"
-                                type="text"
-                                placeholder="Digite seu usuário"
+                                type="email"
+                                placeholder="Digite seu e-mail"
                                 autoComplete="username"
                                 value={usuario}
-                                onChange={(event) =>
+                                onChange={(event) => {
                                     setUsuario(event.target.value)
-                                }
+                                    setMensagem("")
+                                }}
                                 required
                             />
 
                         </div>
+
+                        {/* CAMPO DE SENHA */}
 
                         <div className="form-group">
 
@@ -117,13 +163,18 @@ function LoginBody() {
 
                                 <input
                                     id="senha"
-                                    type={mostrarSenha ? "text" : "password"}
+                                    type={
+                                        mostrarSenha
+                                            ? "text"
+                                            : "password"
+                                    }
                                     placeholder="Digite sua senha"
                                     autoComplete="current-password"
                                     value={senha}
-                                    onChange={(event) =>
+                                    onChange={(event) => {
                                         setSenha(event.target.value)
-                                    }
+                                        setMensagem("")
+                                    }}
                                     required
                                 />
 
@@ -151,12 +202,16 @@ function LoginBody() {
 
                         </div>
 
+                        {/* RECUPERAÇÃO DE SENHA */}
+
                         <Link
                             className="forgot-password"
                             to="/recuperar-senha"
                         >
                             Esqueceu a senha?
                         </Link>
+
+                        {/* BOTÃO DE LOGIN */}
 
                         <button
                             type="submit"
@@ -165,50 +220,79 @@ function LoginBody() {
                             Entrar
                         </button>
 
+                        {/* MENSAGENS DE FEEDBACK */}
+
                         {mensagem && (
-                            <p className="login-message" role="status">
+
+                            <p
+                                className="login-message"
+                                role="status"
+                            >
                                 {mensagem}
                             </p>
+
                         )}
 
                     </form>
 
+                    {/* DIVISOR */}
+
                     <div className="login-divider">
+
                         <span></span>
+
                         <p>Ou entre com</p>
+
                         <span></span>
+
                     </div>
+
+                    {/* LOGIN SOCIAL */}
 
                     <div className="social-buttons">
 
                         <button
                             type="button"
                             onClick={() =>
-                                setMensagem("Login com Google em desenvolvimento.")
+                                setMensagem(
+                                    "Login com Google em desenvolvimento."
+                                )
                             }
                         >
+
                             <FcGoogle size={21} />
+
                             Google
+
                         </button>
 
                         <button
                             type="button"
                             onClick={() =>
-                                setMensagem("Login com LinkedIn em desenvolvimento.")
+                                setMensagem(
+                                    "Login com LinkedIn em desenvolvimento."
+                                )
                             }
                         >
+
                             <FaLinkedin
                                 size={21}
                                 color="#0077B5"
                             />
+
                             LinkedIn
+
                         </button>
 
                     </div>
 
+                    {/* LINK DE CADASTRO */}
+
                     <div className="register-link">
 
-                        <p>Ainda não tem uma conta?</p>
+                        <p>
+                            Ainda não tem uma conta?
+                        </p>
 
                         <Link to="/cadastro">
                             Cadastre-se
@@ -221,6 +305,7 @@ function LoginBody() {
             </section>
 
         </main>
+
     )
 }
 
