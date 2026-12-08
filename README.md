@@ -1,24 +1,23 @@
 
 <div align="center">
 
-<picture>
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./public/brand/logo-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./public/brand/logo.svg">
-    <img src="./public/brand/logo.svg" width="280" alt="Eletrostore">
-</picture>
+    <img src="./public/brand/logo.svg" width="300" alt="Eletrostore">
+  </picture>
 
-# Authentication Experience
+  # Authentication Experience
 
-**Da identidade visual ao desenvolvimento de uma experiência digital.**
+  **Da identidade visual ao desenvolvimento de uma experiência digital.**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+  ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+  ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![Version](https://img.shields.io/badge/Version-1.0.0-2563EB)
-![Status](https://img.shields.io/badge/Status-Front--end-green)
+  ![Version](https://img.shields.io/badge/Version-1.0.0-2563EB)
+  ![Status](https://img.shields.io/badge/Status-Front--end-success)
 
 </div>
 
@@ -26,22 +25,38 @@
 
 ## Sobre o projeto
 
-A Eletrostore é um projeto de e-commerce de produtos eletrônicos, desenvolvido como parte da minha formação em Desenvolvimento Full Stack na Digital College.
+A Eletrostore é um projeto de e-commerce de produtos
+eletrônicos, desenvolvido como parte da minha formação
+em Desenvolvimento Full Stack na Digital College.
 
-Nesta primeira versão, o projeto concentra-se na experiência de acesso à conta do usuário, conectando identidade visual, design de interfaces e desenvolvimento Front-end.
+Nesta primeira versão, o projeto concentra-se na experiência
+de acesso à conta do usuário, conectando branding,
+design de interfaces, experiência do usuário e
+desenvolvimento Front-end.
 
-A proposta é transformar os conhecimentos adquiridos durante a formação em uma aplicação com identidade própria, interfaces responsivas e código organizado.
+A proposta é transformar os conhecimentos adquiridos
+durante a formação em uma aplicação com identidade
+própria, interfaces responsivas e código organizado.
 
 ---
 
-## Objetivos
+## Identidade visual
 
-- Aplicar conhecimentos de React e JavaScript.
-- Desenvolver interfaces modernas e responsivas.
-- Construir uma identidade visual consistente.
-- Implementar componentes reutilizáveis.
-- Trabalhar com validação de formulários.
-- Aplicar boas práticas de organização e versionamento.
+O projeto possui uma identidade visual própria, desenvolvida
+para transmitir tecnologia, inovação e confiança.
+
+- Desenvolvimento de logotipo e símbolo.
+- Paleta de cores institucional.
+- Sistema tipográfico.
+- Design System.
+- Variáveis CSS reutilizáveis.
+- Interfaces responsivas.
+- Padronização visual dos componentes.
+
+### Conceito da marca
+
+> O futuro é digital.
+> Conecte-se ao futuro.
 
 ---
 
@@ -49,103 +64,84 @@ A proposta é transformar os conhecimentos adquiridos durante a formação em um
 
 ### Login
 
-- Interface de acesso à conta.
-- Validação dos campos.
-- Visualização e ocultação da senha.
-- Navegação para cadastro.
-- Navegação para recuperação de senha.
+- Validação de campos.
+- Visualização e ocultação de senha.
+- Acesso demonstrativo pelo e-mail cadastrado.
+- Redirecionamento para a área do cliente.
+- Interfaces para futuras integrações com Google e LinkedIn.
 
 ### Cadastro
 
-- Formulário de criação de conta.
-- Validação de e-mail.
-- Validação dos requisitos da senha.
-- Indicador dinâmico de força da senha.
+- Cadastro demonstrativo de usuários.
+- Validação de nome e e-mail.
 - Confirmação de senha.
-- Feedback visual de sucesso e erro.
+- Indicador dinâmico de força da senha.
+- Validação dos requisitos de senha.
+- Feedback visual em tempo real.
 
 ### Recuperação de senha
 
-Fluxo demonstrativo composto por quatro etapas:
+- Fluxo demonstrativo em quatro etapas.
+- Validação de campos.
+- Criação de nova senha simulada.
+- Reutilização do componente PasswordStrength.
 
-1. Identificação por e-mail.
-2. Verificação do código.
-3. Redefinição de senha.
-4. Confirmação e retorno ao login.
+### Minha Conta
 
-Código de verificação demonstrativo: 123456.
-
----
-
-## Branding e Design System
-
-A identidade visual foi desenvolvida com foco em tecnologia,
-modernidade, clareza e consistência.
-
-| Cor | Hexadecimal |
-|---|---|
-| Primary Blue | #2563EB |
-| Dark Navy | #0F172A |
-| Accent Blue | #38BDF8 |
-| Light Surface | #F8FAFC |
-| White | #FFFFFF |
-
-### Tipografia
-
-Inter
-
-### Elementos visuais
-
-- Logotipo principal.
-- Logotipo negativo.
-- Símbolo institucional.
-- Favicon.
-- Variáveis CSS.
-- Estilos globais.
-- Componentes reutilizáveis.
+- Saudação personalizada.
+- Exibição dinâmica do nome e e-mail.
+- Avatar com iniciais do usuário.
+- Indicador de sessão demonstrativa.
+- Redirecionamento quando não existe sessão.
+- Logout.
+- Interface para futuras funcionalidades de e-commerce.
 
 ---
 
 ## Tecnologias utilizadas
 
-- React
-- JavaScript
-- HTML5
-- CSS3
-- Vite
-- React Router DOM
-- React Icons
-- Git
-- GitHub
+| Tecnologia | Aplicação |
+| --- | --- |
+| React | Desenvolvimento de interfaces |
+| JavaScript | Lógica da aplicação |
+| JSX | Estrutura dos componentes |
+| CSS3 | Estilização e responsividade |
+| Vite | Ambiente de desenvolvimento |
+| React Router DOM | Gerenciamento de rotas |
+| Context API | Compartilhamento de estados |
+| React Icons | Biblioteca de ícones |
+| ESLint | Análise estática do código |
+| Git | Controle de versões |
+| GitHub | Gerenciamento do repositório |
 
 ---
 
-## Estrutura do projeto
+## Arquitetura do projeto
 
 ```text
-eletrostore-frontend/
-├── public/
-│   └── brand/
-├── src/
-│   ├── assets/
-│   ├── Components/
-│   │   ├── Header/
-│   │   ├── LoginBody/
-│   │   ├── RegisterBody/
-│   │   ├── RecoveryBody/
-│   │   └── PasswordStrength/
-│   ├── Pages/
-│   │   ├── LoginPage.jsx
-│   │   ├── RegisterPage.jsx
-│   │   └── RecoveryPage.jsx
-│   ├── styles/
-│   │   ├── global.css
-│   │   └── variables.css
-│   ├── App.jsx
-│   └── main.jsx
-├── package.json
-├── package-lock.json
-└── README.md
+src/
+├── assets/
+├── Components/
+│   ├── AccountBody/
+│   ├── Header/
+│   ├── LoginBody/
+│   ├── PasswordStrength/
+│   ├── RecoveryBody/
+│   └── RegisterBody/
+├── contexts/
+│   ├── AuthContext.jsx
+│   ├── AuthProvider.jsx
+│   └── useAuth.js
+├── Pages/
+│   ├── AccountPage.jsx
+│   ├── LoginPage.jsx
+│   ├── RecoveryPage.jsx
+│   └── RegisterPage.jsx
+├── styles/
+│   ├── global.css
+│   └── variables.css
+├── App.jsx
+└── main.jsx
 ```
 
 ---
@@ -153,58 +149,70 @@ eletrostore-frontend/
 ## Rotas da aplicação
 
 | Rota | Descrição |
-|---|---|
+| --- | --- |
+| / | Redirecionamento para login |
 | /login | Acesso à conta |
-| /cadastro | Criação de conta |
+| /cadastro | Cadastro de usuário |
 | /recuperar-senha | Recuperação de senha |
+| /minha-conta | Área do cliente |
 
 ---
 
-## Como executar o projeto
+## Executando o projeto
 
-### Clonar o repositório
+Clone o repositório:
 
 ```bash
 git clone https://github.com/romuloteixeira-dev/eletrostore-frontend.git
 ```
 
-### Acessar o diretório
+Acesse a pasta:
 
 ```bash
 cd eletrostore-frontend
 ```
 
-### Instalar as dependências
+Instale as dependências:
 
 ```bash
 npm install
 ```
 
-### Executar a aplicação
+Inicie o servidor:
 
 ```bash
 npm run dev
 ```
 
-Acesse o endereço informado pelo Vite no terminal.
+Acesse o endereço informado pelo terminal.
 
-### Gerar a versão de produção
+---
+
+## Qualidade do código
+
+O projeto utiliza ferramentas de validação e compilação
+para auxiliar na manutenção e organização do código.
 
 ```bash
+npm run lint
 npm run build
+npm audit
 ```
 
 ---
 
-## Qualidade e versionamento
+## Aviso importante
 
-- Testes manuais de navegação.
-- Validação dos formulários.
-- Testes de responsividade.
-- Build de produção concluído.
-- Auditoria de dependências com zero vulnerabilidades detectadas em 07/12/2026.
-- Organização das branches main e develop.
-- Integração de alterações através de Pull Request.
+Esta versão contempla exclusivamente o Front-end.
+
+O cadastro, o login, a recuperação de senha e o gerenciamento
+de sessão são demonstrativos.
+
+Os dados são mantidos temporariamente na memória do React
+e descartados quando a aplicação é recarregada.
+
+Não existe autenticação real, armazenamento de senhas,
+envio de e-mails ou integração com banco de dados.
 
 ---
 
@@ -217,43 +225,24 @@ npm run build
 - [x] Login
 - [x] Cadastro
 - [x] Recuperação de senha
-- [x] Componentização
+- [x] Indicador de força da senha
+- [x] Context API
+- [x] Sessão demonstrativa
+- [x] Área do cliente
+- [x] Logout
 
-### V2.0 — Store Experience
+### Próximas versões
 
-- [ ] Homepage
-- [ ] Header e Footer
+- [ ] Página inicial do e-commerce
 - [ ] Catálogo de produtos
-- [ ] Pesquisa e filtros
-- [ ] Detalhes do produto
-
-### V3.0 — Shopping Experience
-
+- [ ] Página de detalhes do produto
 - [ ] Carrinho de compras
-- [ ] Checkout
-- [ ] Área do cliente
-
-### V4.0 — Full Stack Experience
-
-- [ ] Banco de dados
-- [ ] Back-end
-- [ ] API REST
+- [ ] Desenvolvimento Back-end
+- [ ] Integração com MariaDB
 - [ ] Autenticação real
-- [ ] Integração Full Stack
-
----
-
-## Considerações
-
-Esta versão é um protótipo funcional exclusivamente Front-end.
-
-Os fluxos de login, cadastro e recuperação de senha são
-demonstrativos, sem autenticação real, armazenamento de
-credenciais ou integração com servidor.
-
-O projeto possui origem nas atividades acadêmicas da Digital College,
-com personalizações e evoluções voltadas ao aprendizado e à
-construção de portfólio profissional.
+- [ ] Login com Google
+- [ ] Login com LinkedIn
+- [ ] Gerenciamento de pedidos
 
 ---
 
@@ -261,19 +250,17 @@ construção de portfólio profissional.
 
 **Rômulo Teixeira**
 
-Desenvolvedor Full Stack em formação |
-Marketing, Branding e Direção Criativa.
+Estudante de Desenvolvimento Full Stack.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/romuloteixeira-dev)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/romuloteixeira/)
+Projeto desenvolvido com o propósito de integrar
+design, tecnologia e experiência do usuário.
 
 ---
 
 <div align="center">
 
-Desenvolvido por Rômulo Teixeira — 2026.
+  **Eletrostore — O futuro é digital.**
 
-**Criatividade, estratégia e tecnologia.**
+  Desenvolvido por Rômulo Teixeira · 2026
 
 </div>
