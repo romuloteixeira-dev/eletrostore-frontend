@@ -16,7 +16,7 @@
   ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-  ![Version](https://img.shields.io/badge/Version-1.0.1-2563EB)
+  ![Version](https://img.shields.io/badge/Version-1.0.2-2563EB)
   ![Status](https://img.shields.io/badge/Status-Front--end-success)
 
 </div>
@@ -242,15 +242,13 @@ Não utilize credenciais reais nesta demonstração.
 
 ## Histórico de versões
 
-### v1.0.1 — Authentication & Deployment Fixes
+### v1.0.2 — SPA Routing Fix
 
-- Correção de compatibilidade com ambientes Linux.
-- Validação demonstrativa de e-mail e senha.
-- Integração entre cadastro, login e recuperação de senha.
-- Invalidação da senha anterior após redefinição.
-- Feedback visual para credenciais incorretas.
-- Hospedagem na Vercel.
-- Integração de deploy automático com GitHub.
+- Correção do erro 404 ao recarregar páginas na Vercel.
+- Configuração de rewrites através do arquivo `vercel.json`.
+- Suporte ao acesso direto às rotas da aplicação.
+- Melhoria na estabilidade da navegação em produção.
+- Validação das rotas de login, cadastro e recuperação de senha.
 
 ### v1.0.0 — Authentication Experience
 
