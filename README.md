@@ -16,7 +16,7 @@
   ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
   ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-  ![Version](https://img.shields.io/badge/Version-1.0.0-2563EB)
+  ![Version](https://img.shields.io/badge/Version-1.0.1-2563EB)
   ![Status](https://img.shields.io/badge/Status-Front--end-success)
 
 </div>
@@ -39,6 +39,16 @@ durante a formação em uma aplicação com identidade
 própria, interfaces responsivas e código organizado.
 
 ---
+
+## Demonstração online
+
+Acesse a aplicação diretamente pelo navegador:
+
+[⚡ Acessar Eletrostore](https://eletrostore-frontend.vercel.app)
+
+Aplicação hospedada na Vercel, com integração de deploy
+automático através do GitHub.
+
 
 ## Identidade visual
 
@@ -66,7 +76,9 @@ para transmitir tecnologia, inovação e confiança.
 
 - Validação de campos.
 - Visualização e ocultação de senha.
-- Acesso demonstrativo pelo e-mail cadastrado.
+- Validação demonstrativa de e-mail e senha.
+- Identificação de contas não cadastradas.
+- Feedback visual para senhas incorretas.
 - Redirecionamento para a área do cliente.
 - Interfaces para futuras integrações com Google e LinkedIn.
 
@@ -77,14 +89,19 @@ para transmitir tecnologia, inovação e confiança.
 - Confirmação de senha.
 - Indicador dinâmico de força da senha.
 - Validação dos requisitos de senha.
+- Gerenciamento temporário de credenciais com Context API.
 - Feedback visual em tempo real.
 
 ### Recuperação de senha
 
 - Fluxo demonstrativo em quatro etapas.
 - Validação de campos.
-- Criação de nova senha simulada.
+- Verificação de código demonstrativo.
+- Validação dos requisitos da nova senha.
+- Redefinição da senha cadastrada.
+- Invalidação da senha anterior.
 - Reutilização do componente PasswordStrength.
+- Confirmação visual da recuperação.
 
 ### Minha Conta
 
@@ -113,6 +130,7 @@ para transmitir tecnologia, inovação e confiança.
 | ESLint | Análise estática do código |
 | Git | Controle de versões |
 | GitHub | Gerenciamento do repositório |
+| Vercel | Hospedagem e deploy automático |
 
 ---
 
@@ -203,18 +221,47 @@ npm audit
 
 ## Aviso importante
 
+
 Esta versão contempla exclusivamente o Front-end.
 
 O cadastro, o login, a recuperação de senha e o gerenciamento
 de sessão são demonstrativos.
 
-Os dados são mantidos temporariamente na memória do React
-e descartados quando a aplicação é recarregada.
+As credenciais fictícias são mantidas temporariamente na memória
+do React e descartadas quando a aplicação é recarregada.
 
-Não existe autenticação real, armazenamento de senhas,
+A recuperação de senha substitui a credencial anterior,
+permitindo o acesso somente com a senha atualizada.
+
+Não existe autenticação real, armazenamento persistente de senhas,
 envio de e-mails ou integração com banco de dados.
 
+Não utilize credenciais reais nesta demonstração.
+
 ---
+
+## Histórico de versões
+
+### v1.0.1 — Authentication & Deployment Fixes
+
+- Correção de compatibilidade com ambientes Linux.
+- Validação demonstrativa de e-mail e senha.
+- Integração entre cadastro, login e recuperação de senha.
+- Invalidação da senha anterior após redefinição.
+- Feedback visual para credenciais incorretas.
+- Hospedagem na Vercel.
+- Integração de deploy automático com GitHub.
+
+### v1.0.0 — Authentication Experience
+
+- Primeira versão oficial do Front-end.
+- Identidade visual e Design System.
+- Login, cadastro e recuperação de senha.
+- Context API e gerenciamento de sessão.
+- Área Minha Conta e logout.
+
+
+## Roadmap
 
 ## Roadmap
 
@@ -231,18 +278,15 @@ envio de e-mails ou integração com banco de dados.
 - [x] Área do cliente
 - [x] Logout
 
-### Próximas versões
+### V1.0.1 — Authentication & Deployment Fixes
 
-- [ ] Página inicial do e-commerce
-- [ ] Catálogo de produtos
-- [ ] Página de detalhes do produto
-- [ ] Carrinho de compras
-- [ ] Desenvolvimento Back-end
-- [ ] Integração com MariaDB
-- [ ] Autenticação real
-- [ ] Login com Google
-- [ ] Login com LinkedIn
-- [ ] Gerenciamento de pedidos
+- [x] Validação de credenciais demonstrativas
+- [x] Redefinição de senha
+- [x] Invalidação da senha anterior
+- [x] Feedback visual de erros
+- [x] Compatibilidade com Linux
+- [x] Hospedagem na Vercel
+- [x] Integração de deploy automático
 
 ---
 
