@@ -41,8 +41,8 @@ function RegisterBody() {
             return
         }
 
-        cadastrar(nome, email)
-
+        cadastrar(nome, email, senha)
+        
         setSucesso(true)
 
         setSenha("")
