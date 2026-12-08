@@ -3,6 +3,7 @@ import { isPasswordValid } from "../PasswordStrength/passwordRules"
 import { useState } from "react"
 import { Link } from "react-router-dom"
 import { FaRegEye, FaRegEyeSlash } from "react-icons/fa"
+import { useAuth } from "../../contexts/useAuth.js"
 
 import "./RegisterBody.css"
 
@@ -15,6 +16,7 @@ function RegisterBody() {
     const [mostrarSenha, setMostrarSenha] = useState(false)
     const [mensagem, setMensagem] = useState("")
     const [sucesso, setSucesso] = useState(false)
+    const { cadastrar } = useAuth()
 
 
     const senhaValida = isPasswordValid(senha)
@@ -39,10 +41,15 @@ function RegisterBody() {
             return
         }
 
+        cadastrar(nome, email)
+
         setSucesso(true)
 
+        setSenha("")
+        setConfirmarSenha("")
+
         setMensagem(
-            "Formulário validado com sucesso! Cadastro demonstrativo."
+            "Conta demonstrativa criada! Você já pode realizar o login."
         )
     }
 
